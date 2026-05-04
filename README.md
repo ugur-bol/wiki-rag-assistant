@@ -7,7 +7,7 @@ A local Retrieval-Augmented Generation (RAG) system that answers questions about
 
 ## 🎬 Demo Video
 
-> **[Watch the 5-minute demo on YouTube](https://youtube.com/TODO_REPLACE_WITH_ACTUAL_LINK)**
+> **[▶️ Watch the 5-minute demo on YouTube](https://www.youtube.com/watch?v=lbMq_G_w7z0)**
 
 ---
 
