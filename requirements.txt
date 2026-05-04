@@ -1,0 +1,21 @@
+# Wikipedia RAG Assistant - Dependencies
+# Python 3.10+
+
+# Vector Database
+chromadb>=0.5.0
+
+# Web Scraping
+wikipedia-api>=0.6.0
+requests>=2.31.0
+
+# LLM & Embeddings (Ollama HTTP API)
+ollama>=0.3.0
+
+# Metadata Database
+# sqlite3 is part of Python standard library
+
+# UI
+streamlit>=1.35.0
+
+# Utilities
+tqdm>=4.66.0
